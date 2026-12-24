@@ -1,0 +1,9 @@
+# Build artifacts
+host/*.exe
+host/*.dll
+node_modules/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

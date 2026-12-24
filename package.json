@@ -1,0 +1,14 @@
+{
+  "name": "paper-notes",
+  "productName": "Ben Note",
+  "version": "1.0.0",
+  "description": "Ben Note — تطبيق ملاحظات على الورق لجهاز الكمبيوتر",
+  "main": "electron-main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "39.8.10"
+  }
+}
